@@ -19,7 +19,7 @@ var html = `<div class="mobile-menu"></div>
 <li><a href="/`+newtime+`/top-100" title="Top 100 Torrents">Top 100</a></li>
 <li><a href="/`+newtime+`/trending" title="Trending Torrents">Trending</a></li>
 <li><a href="https://telegram.dog/joinchat/5PYMXpqIV2M4MDJh" title="Telegram">TG Group</a></li> 
-<li><a href="https://telegram.dog/HashHackers" title="Telegram">TG Channel</a></li> 
+<li><a href="https://telegram.dog/+MsRwlggKy8RiMzMx" title="Telegram">TG Channel</a></li> 
 </ul>
 </nav>
 </div>
@@ -78,7 +78,7 @@ var html = `<div class="mobile-menu"></div>
 <li><a href="https://1337x-to.hashhackers.com">Home</a></li>
 <li class="active"><a href="/`+newtime+`/home/">Full Home Page</a></li>
 <li><a href="https://telegram.dog/joinchat/5PYMXpqIV2M4MDJh">TG Group</a></li> 
-<li><a href="https://telegram.dog/HashHackers">TG Channel</a></li>
+<li><a href="https://telegram.dog/+MsRwlggKy8RiMzMx">TG Channel</a></li>
 <li><a href="https://github.com/1337-to/homepage-cdn">GitHub</a></li>
 <li><a href="https://ad-free-1337x.pages.dev/">Ad-Free Version</a></li>
 </ul>
